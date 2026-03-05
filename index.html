@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <title>ONYX — Premium Digital Agency</title>
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="assets/css/styles.css">
+
+  <!-- GSAP -->
+  <link
+    href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@300;400;500&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="https://kit.fontawesome.com/yourkit.js" crossorigin="anonymous"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+</head>
+
+<body>
+
+  <!-- PRELOADER -->
+  <div id="preloader">
+    <div class="loader-inner">
+      <div class="logo-container magnetic">
+        <img src="/assets/images/image-logo.png" alt="ONYX Logo">
+        <div class="logo-mask"></div>
+      </div>
+      <span class="loader-text"></span>
+    </div>
+  </div>
+
+  <!-- ===== PREMIUM NAVBAR ===== -->
+  <nav>
+    <div class="nav-progress"></div>
+
+    <div class="logo">ONYX</div>
+
+    <ul class="nav-links">
+      <div class="hover-bg"></div>
+
+      <li><a href="#hero"><span>Home</span></a></li>
+      <li><a href="#about"><span>About</span></a></li>
+      <li class="dropdown"><a href="#mega-pricing"><span>Services</span></a></li>
+      <li><a href="#contact" class="contact-btn"><span>Contact</span></a></li>
+    </ul>
+
+    <div class="hamburger">
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+  </nav>
+
+  <!-- HERO / ABOUT SECTION -->
+  <section id="hero">
+    <!-- Cinematic Video Background -->
+    <video autoplay muted loop playsinline id="heroVideo">
+      <source src="assets/videos/coding-bg.mp4" type="video/mp4">
+      Your browser does not support the video tag.
+    </video>
+
+    <!-- WebGL Canvas for Nebula + Code Streams -->
+    <canvas id="heroWebGL"></canvas>
+
+    <!-- Floating Particle Overlay -->
+    <canvas id="heroParticles"></canvas>
+
+    <!-- Dark Gradient Overlay -->
+    <div class="hero-overlay"></div>
+
+    <!-- Hero Content -->
+    <div class="hero-content">
+      <h1 class="hero-title">We Build Digital Empires</h1>
+      <p class="hero-subtitle">
+        Premium Solutions for <span class="glow-effect"></span> Clients
+      </p>
+      <div class="hero-buttons">
+        <a href="#mega-pricing" class="cta-btn">Our Services</a>
+        <a href="#contact" class="cta-btn secondary">Get in Touch</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROCESS SECTION -->
+  <section class="process-section">
+    <canvas id="processAuroraCanvas"></canvas>
+    <div class="container">
+      <h2 class="process-title">Our Strategic Process</h2>
+      <p class="process-subtitle">A clear, proven approach that turns ideas into measurable business growth</p>
+
+      <div class="process-grid row-layout">
+        <div class="process-card-wrapper">
+          <canvas class="cardParticles"></canvas>
+          <div class="process-card">
+            <div class="process-icon">🔍</div>
+            <h3>Discovery & Research</h3>
+            <p>We analyze your business, competitors, and audience to create a data-driven strategy.</p>
+          </div>
+        </div>
+        <div class="process-card-wrapper">
+          <canvas class="cardParticles"></canvas>
+          <div class="process-card">
+            <div class="process-icon">📝</div>
+            <h3>Strategy & Architecture</h3>
+            <p>We map user journeys, design funnels, and plan website architecture to maximize conversions.</p>
+          </div>
+        </div>
+        <div class="process-card-wrapper">
+          <canvas class="cardParticles"></canvas>
+          <div class="process-card">
+            <div class="process-icon">🎨</div>
+            <h3>Design & Development</h3>
+            <p>We build visually stunning, mobile-first websites integrated with automation and lead capture systems.
+            </p>
+          </div>
+        </div>
+        <div class="process-card-wrapper">
+          <canvas class="cardParticles"></canvas>
+          <div class="process-card">
+            <div class="process-icon">📈</div>
+            <h3>Optimization & Growth</h3>
+            <p>We monitor performance, enhance SEO, and scale systems for continuous business growth.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- about -->
+
+  
+  <section id="about" class="about-section" style="padding:100px 0; background:#0d0d0d; color:#fff; position:relative;">
+
+
+    <div class="about-container"
+      style="display:flex; flex-wrap:wrap; align-items:center; gap:50px; max-width:1200px; margin:0 auto;">
+
+  
+      <div class="about-image" style="position:relative; flex:1 1 400px; min-width:300px;">
+        <img src="assets/images/about-image.jpg.png" alt="ONYX Digital Agency"
+          style="width:100%; border-radius:15px; display:block;">
+
+      
+        <canvas id="aboutParticlesCanvas"
+          style="position:absolute; top:0; left:0; width:100%; height:100%; z-index:1;"></canvas>
+        <canvas id="aboutGoldenLines"
+          style="position:absolute; top:0; left:0; width:100%; height:100%; z-index:2;"></canvas>
+        <canvas id="aboutEliteSparks"
+          style="position:absolute; top:0; left:0; width:100%; height:100%; z-index:3;"></canvas>
+        <div class="image-shimmer"
+          style="position:absolute; top:0; left:0; width:100%; height:100%; z-index:4; pointer-events:none;"></div>
+      </div>
+
+      <div class="about-content" style="flex:1 1 400px; min-width:300px; position:relative; z-index:5;">
+
+        <h2 class="about-title" style="font-size:2rem; margin-bottom:20px; color:#fff;">
+          <span>ONYX Digital Agency</span><br>
+          <span style="color:#ffd700;">Crafting Digital Growth</span>
+        </h2>
+
+        <p style="line-height:1.6; margin-bottom:20px;">
+          We are a <strong>strategic growth partner</strong> for ambitious brands. Our mission: elevate your digital
+          presence with <strong>innovative, premium, performance-driven solutions</strong>.
+        </p>
+
+        <p style="line-height:1.6; margin-bottom:30px;">
+          From intelligent web solutions to elegant brand systems, we transform ideas into <strong>high-impact digital
+            realities</strong> that accelerate business growth.
+        </p>
+
+        
+        <div class="about-stats" style="display:flex; gap:30px; margin-bottom:30px;">
+          <div class="stat" style="text-align:center;">
+            <h3 style="font-size:1.5rem; color:#ffd700;"><span class="counter" data-target="150">0</span>+</h3>
+            <span>Projects Delivered</span>
+          </div>
+          <div class="stat" style="text-align:center;">
+            <h3 style="font-size:1.5rem; color:#ffd700;"><span class="counter" data-target="95">0</span>%</h3>
+            <span>Client Retention</span>
+          </div>
+        </div>
+
+        <a href="#contact" class="about-btn"
+          style="display:inline-block; padding:12px 30px; background:#ffd700; color:#000; border-radius:50px; font-weight:bold; text-decoration:none; transition:all 0.3s ease;">
+          Start Your Growth
+        </a>
+
+      </div>
+
+    </div>
+
+  </section>
+  <!-- ABOUT SECTION END -->
+
+  <!-- SERVICES / PACKAGES SECTION -->
+  <section id="mega-pricing" class="mega-pricing-section">
+    <div class="container">
+      <h2 class="section-title">Ultra Elite Investment Packages</h2>
+      <p class="section-subtitle">For clients who dream big & want next-level growth</p>
+
+      <div class="mega-pricing-cards">
+        <!-- BASIC CARD -->
+        <div class="mega-card basic" data-speed="20">
+          <div class="card-bg holographic basic-bg"></div>
+          <div class="card-content">
+            <h3 class="card-title">Basic</h3>
+            <ul class="card-features">
+              <li>AI-Ready Website</li>
+              <li>Mobile responsive design</li>
+              <li>SEO-ready structure</li>
+              <li>Clear calls-to-action</li>
+            </ul>
+            <button class="cta-btn">Start Now</button>
+          </div>
+        </div>
+
+        <!-- STANDARD CARD -->
+        <div class="mega-card standard" data-speed="35">
+          <div class="card-bg holographic standard-bg"></div>
+          <div class="card-content">
+            <h3 class="card-title">Standard <span class="popular">Most Popular</span></h3>
+            <ul class="card-features">
+              <li>AI Website + Chatbot System</li>
+              <li>Conversion-focused website</li>
+              <li>24/7 visitor engagement</li>
+              <li>Google Sheets / CRM integration</li>
+            </ul>
+            <button class="cta-btn">Book a Call</button>
+          </div>
+        </div>
+
+        <!-- PREMIUM CARD -->
+        <div class="mega-card premium" data-speed="50">
+          <div class="card-bg holographic premium-bg"></div>
+          <div class="card-content">
+            <h3 class="card-title">Premium</h3>
+            <ul class="card-features">
+              <li>AI Sales & Automation System</li>
+              <li>SEO & AI-optimized website</li>
+              <li>AI voice calling agent</li>
+              <li>Monthly performance reports</li>
+            </ul>
+            <button class="cta-btn">Apply Now</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+<!-- CONTACT SECTION -->
+<section id="contact">
+  <canvas id="contactCanvas"></canvas>
+
+  <div class="contact-content">
+    <h2>Work with <span class="gold">ONYX Digital Agency</span></h2>
+
+    <form id="contactForm">
+      <input type="text" id="name" placeholder="Your Name" required>
+      <input type="email" id="email" placeholder="Your Email" required>
+      <textarea id="message" placeholder="Your Message" rows="4"></textarea>
+
+      <label style="margin-top:10px; display:block; color:#fff;">
+        Schedule a Call (optional):
+      </label>
+      <input type="date" id="date">
+      <input type="time" id="time">
+
+      <div class="button-group">
+        <button type="button" id="sendMessageBtn">Send Message</button>
+        <button type="button" id="scheduleBtn">Schedule Call</button>
+      </div>
+    </form>
+  </div>
+</section>
+
+<!-- Load EmailJS SDK -->
+<script src="https://cdn.jsdelivr.net/npm/emailjs-com@3/dist/email.min.js"></script>
+
+
+
+
+<!-- FOOTER SECTION -->
+<footer class="trillion-footer">
+
+  <!-- Liquid Gold Canvas -->
+  <canvas id="liquidGold"></canvas>
+
+  <!-- Particle Trail Canvas -->
+  <canvas id="particleTrail"></canvas>
+
+  <!-- Spotlight -->    
+  <div class="spotlight"></div>
+
+  <div class="trillion-container">
+
+    <!-- BRAND -->
+    <div class="trillion-card brand-card">
+      <h2 class="logo">ONXY <span>AGENCY</span></h2>
+      <p>Crafting elite digital empires that combine creativity, tech mastery, and executive precision. Luxury, performance, and trust — all in one.</p>
+    </div>
+
+    <!-- ACTION -->
+    <div class="trillion-card action-card">
+      <!-- Redirect to contact section -->
+      <a href="#contact" class="trillion-btn primary">
+        <i class="fas fa-envelope"></i> Start a Project
+      </a>
+      <a href="#contact" class="trillion-btn secondary">
+        <i class="fas fa-phone"></i> Schedule a Call
+      </a>
+    </div>
+
+    <!-- CONTACT -->
+    <div class="trillion-card contact-card">
+      <a href="https://wa.me/923171323146" target="_blank">
+        <i class="fab fa-whatsapp"></i> WhatsApp Direct
+      </a>
+      <a href="https://www.linkedin.com/in/muhammad-usama-20a885342" target="_blank">
+        <i class="fab fa-linkedin"></i> LinkedIn Direct
+      </a>
+      <a href="mailto:executive.onyx@gmail.com">
+        <i class="fas fa-envelope"></i> Email Direct
+      </a>
+    </div>
+
+  </div>
+
+  <div class="trillion-bottom">
+    © 2026 ONXY AGENCY — Ultra-Trillion Luxury Experience
+  </div>
+
+</footer>
+
+<!-- Font Awesome CDN for icons -->
+<script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+
+
+  <script src="assets/js/main.js"></script>
+  <!-- EmailJS SDK -->
+  <script src="https://cdn.jsdelivr.net/npm/emailjs-com@3/dist/email.min.js"></script>
+  <script>
+    emailjs.init("onyx.official@gmail.com"); // Replace with your EmailJS public key
+  </script>
+
+
+</body>
+
+</html>
